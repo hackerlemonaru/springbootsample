@@ -31,3 +31,8 @@ A simple sample of Rest API by [Spring Boot](https://spring.io/projects/spring-b
     - `entity`: Entities
     - `repository`: Repositories
   
+## Test APIs
+
+1. Run server.
+
+```shell
