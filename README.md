@@ -25,3 +25,9 @@ A simple sample of Rest API by [Spring Boot](https://spring.io/projects/spring-b
   - `application`: Business logics
     - `config`: Configuration classes
     - `dto`: DTOs
+    - `sevice`: Service classes
+    - `common`: Constants, exception, utilities
+  - `domain`: Data access
+    - `entity`: Entities
+    - `repository`: Repositories
+  
