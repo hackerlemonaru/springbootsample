@@ -11,3 +11,11 @@ import springfox.documentation.spring.web.plugins.Docket;
 import springfox.documentation.swagger2.annotations.EnableSwagger2;
 
 /**
+ * Congifuration class for API documentation with Swagger.
+ *
+ * @author retheviper
+ */
+@Configuration
+@EnableSwagger2
+public class SwaggerConfig {
+
