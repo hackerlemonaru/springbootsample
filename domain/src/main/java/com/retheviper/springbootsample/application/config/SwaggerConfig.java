@@ -28,3 +28,17 @@ public class SwaggerConfig {
     public Docket swaggerDocket() {
         return new Docket(DocumentationType.SWAGGER_2)
                 .apiInfo(springSampleInfo())
+                .select()
+                .apis(RequestHandlerSelectors.basePackage("com.retheviper.springbootsample"))
+                .paths(PathSelectors.any())
+                .build()
+                .useDefaultResponseMessages(false);
+    }
+
+    /**
+     * Create API information for this application.
+     *
+     * @return Created API information
+     */
+    private ApiInfo springSampleInfo() {
+        return new ApiInfoBuilder()
