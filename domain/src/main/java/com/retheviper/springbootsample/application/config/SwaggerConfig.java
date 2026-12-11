@@ -19,3 +19,12 @@ import springfox.documentation.swagger2.annotations.EnableSwagger2;
 @EnableSwagger2
 public class SwaggerConfig {
 
+    /**
+     * Create document for this application with Swagger.
+     *
+     * @return Created API document
+     */
+    @Bean
+    public Docket swaggerDocket() {
+        return new Docket(DocumentationType.SWAGGER_2)
+                .apiInfo(springSampleInfo())
