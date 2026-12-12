@@ -12,3 +12,14 @@ public class CategoryDto {
 
     /**
      * Category ID;
+     */
+    private long id;
+
+    /**
+     * Board that this Category belongs
+     */
+    private BoardDto board;
+
+    /**
+     * Category's name
+     */
