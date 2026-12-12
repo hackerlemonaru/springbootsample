@@ -18,3 +18,8 @@ public class CommentDto {
     private long id;
 
     /**
+     * Article that this comment belongs
+     */
+    private ArticleDto article;
+
+    /**
