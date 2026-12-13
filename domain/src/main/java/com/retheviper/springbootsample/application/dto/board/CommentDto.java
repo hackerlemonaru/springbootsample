@@ -23,3 +23,15 @@ public class CommentDto {
     private ArticleDto article;
 
     /**
+     * Comment's content
+     */
+    private String content;
+
+    /**
+     * Created by
+     */
+    private String createdBy;
+
+    /**
+     * Last modified date
+     */
