@@ -35,3 +35,5 @@ public class CommentDto {
     /**
      * Last modified date
      */
+    private LocalDateTime lastModifiedDate;
+}
