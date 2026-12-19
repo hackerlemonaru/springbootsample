@@ -5,3 +5,11 @@
 A simple sample of Rest API by [Spring Boot](https://spring.io/projects/spring-boot) with Java 11.
 
 ## Includes
+
+- [Gradle](https://gradle.org) Multi Project (With [Groovy](https://groovy-lang.org/))
+- [Lombok](https://projectlombok.org)
+- [JUnit 5](https://junit.org/junit5) Tests
+- [Spring Security](https://spring.io/projects/spring-security) with [JWT](https://jwt.io)
+- [Spring Data JPA](https://spring.io/projects/spring-data-jpa) with [H2](https://www.h2database.com) (Memory Mode)
+
+## Architecture
