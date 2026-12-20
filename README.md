@@ -28,3 +28,18 @@ A simple sample of Rest API by [Spring Boot](https://spring.io/projects/spring-b
     - `sevice`: Service classes
     - `common`: Constants, exception, utilities
   - `domain`: Data access
+    - `entity`: Entities
+    - `repository`: Repositories
+  
+## Test APIs
+
+1. Run server.
+
+```shell
+./gradlew bootRun
+```
+
+2. Import [Postman](https://www.postman.com) data from below.
+
+```shell
+/miscs/SpringBootSample.postman_collection.json
