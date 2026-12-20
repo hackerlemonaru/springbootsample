@@ -5,3 +5,9 @@ plugins {
 
 apply plugin: 'io.spring.dependency-management'
 
+sourceCompatibility = 11
+targetCompatibility = 11
+
+dependencies {
+    runtimeOnly 'com.h2database:h2'
+    testRuntimeOnly 'com.h2database:h2'
