@@ -13,3 +13,8 @@ A simple sample of Rest API by [Spring Boot](https://spring.io/projects/spring-b
 - [Spring Data JPA](https://spring.io/projects/spring-data-jpa) with [H2](https://www.h2database.com) (Memory Mode)
 
 ## Architecture
+
+- `web`: Remoting layer
+  - `config`: Configuration classes
+  - `controller`: Rest controllers
+  - `form`: Request bodies
