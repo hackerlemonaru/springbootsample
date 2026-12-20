@@ -18,3 +18,13 @@ A simple sample of Rest API by [Spring Boot](https://spring.io/projects/spring-b
   - `config`: Configuration classes
   - `controller`: Rest controllers
   - `form`: Request bodies
+  - `interceptor`: Interceptors
+  - `security`: Utilities for security
+  - `viewmodel`: Response bodies
+- `domain`: Business logic and data access layer
+  - `application`: Business logics
+    - `config`: Configuration classes
+    - `dto`: DTOs
+    - `sevice`: Service classes
+    - `common`: Constants, exception, utilities
+  - `domain`: Data access
