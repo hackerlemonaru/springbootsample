@@ -22,3 +22,9 @@ public class CommonBeansConfig {
     public ModelMapper mapper() {
         final ModelMapper mapper = new ModelMapper();
         mapper.getConfiguration().setMatchingStrategy(MatchingStrategies.STRICT);
+        return mapper;
+    }
+
+    /**
+     * A password encoder for encode or decode Member's password.
+     */
