@@ -11,3 +11,12 @@ import java.util.Optional;
 
 /**
  * Congifuration class for Spring Data JPA with custom auditor.
+ *
+ * @author retheviper
+ */
+@Configuration
+@EnableJpaAuditing(auditorAwareRef = "auditorProvider")
+@EnableTransactionManagement
+public class PersistanceConfig {
+
+    /**
