@@ -24,3 +24,9 @@ public class SwaggerConfig {
      *
      * @return Created API document
      */
+    @Bean
+    public Docket swaggerDocket() {
+        return new Docket(DocumentationType.SWAGGER_2)
+                .apiInfo(springSampleInfo())
+                .select()
+                .apis(RequestHandlerSelectors.basePackage("com.retheviper.springbootsample"))
