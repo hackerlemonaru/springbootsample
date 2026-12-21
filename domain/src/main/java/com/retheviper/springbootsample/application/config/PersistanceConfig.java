@@ -20,3 +20,15 @@ import java.util.Optional;
 public class PersistanceConfig {
 
     /**
+     * Get current user name for saving data to database.
+     *
+     * @return Usenname
+     */
+    @Bean
+    public AuditorAware<String> auditorProvider() {
+        return () -> Optional
+                .ofNullable(SecurityContextHolder.getContext().getAuthentication().getName().equals("anonymousUser")
+                        ? "SYSTEM"
+                        : SecurityContextHolder.getContext().getAuthentication().getName());
+    }
+}
