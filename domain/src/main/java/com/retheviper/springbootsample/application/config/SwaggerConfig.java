@@ -9,3 +9,18 @@ import springfox.documentation.service.ApiInfo;
 import springfox.documentation.spi.DocumentationType;
 import springfox.documentation.spring.web.plugins.Docket;
 import springfox.documentation.swagger2.annotations.EnableSwagger2;
+
+/**
+ * Congifuration class for API documentation with Swagger.
+ *
+ * @author retheviper
+ */
+@Configuration
+@EnableSwagger2
+public class SwaggerConfig {
+
+    /**
+     * Create document for this application with Swagger.
+     *
+     * @return Created API document
+     */
