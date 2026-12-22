@@ -18,3 +18,18 @@ public class ArticleDto {
     private long id;
 
     /**
+     * Article's title
+     */
+    private String title;
+
+    /**
+     * Article's content
+     */
+    private String content;
+
+    /**
+     * Board that this article belongs
+     */
+    private BoardDto board;
+
+    /**
