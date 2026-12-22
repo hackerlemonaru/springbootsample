@@ -30,3 +30,11 @@ public class SwaggerConfig {
                 .apiInfo(springSampleInfo())
                 .select()
                 .apis(RequestHandlerSelectors.basePackage("com.retheviper.springbootsample"))
+                .paths(PathSelectors.any())
+                .build()
+                .useDefaultResponseMessages(false);
+    }
+
+    /**
+     * Create API information for this application.
+     *
