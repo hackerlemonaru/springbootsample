@@ -33,3 +33,9 @@ public class ArticleDto {
     private BoardDto board;
 
     /**
+     * Category that this article belongs
+     */
+    private CategoryDto category;
+
+    /**
+     * Created by
