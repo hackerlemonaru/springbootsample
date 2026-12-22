@@ -13,3 +13,8 @@ import java.time.LocalDateTime;
 public class ArticleDto {
 
     /**
+     * Article's ID
+     */
+    private long id;
+
+    /**
