@@ -39,3 +39,8 @@ public class ArticleDto {
 
     /**
      * Created by
+     */
+    private String createdBy;
+
+    /**
+     * Created date
