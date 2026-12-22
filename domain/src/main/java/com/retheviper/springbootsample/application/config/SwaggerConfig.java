@@ -38,3 +38,15 @@ public class SwaggerConfig {
     /**
      * Create API information for this application.
      *
+     * @return Created API information
+     */
+    private ApiInfo springSampleInfo() {
+        return new ApiInfoBuilder()
+                .title("Spring Boot Sample")
+                .description("A simple sample of Spring Boot REST API.")
+                .license("retheviper")
+                .licenseUrl("https://github.com/retheviper")
+                .version("0.0.1")
+                .build();
+    }
+}
