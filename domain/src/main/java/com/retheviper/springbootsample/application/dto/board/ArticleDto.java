@@ -44,3 +44,11 @@ public class ArticleDto {
 
     /**
      * Created date
+     */
+    private LocalDateTime createdDate;
+
+    /**
+     * Last modified date
+     */
+    private LocalDateTime lastModifiedDate;
+}
