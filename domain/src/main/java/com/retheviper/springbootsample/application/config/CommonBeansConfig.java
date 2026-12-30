@@ -26,3 +26,10 @@ public class CommonBeansConfig {
     }
 
     /**
+     * A password encoder for encode or decode Member's password.
+     */
+    @Bean
+    public PasswordEncoder encoder() {
+        return PasswordEncoderFactories.createDelegatingPasswordEncoder();
+    }
+}
