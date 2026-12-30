@@ -16,3 +16,10 @@ import java.util.Optional;
  */
 @Configuration
 @EnableJpaAuditing(auditorAwareRef = "auditorProvider")
+@EnableTransactionManagement
+public class PersistanceConfig {
+
+    /**
+     * Get current user name for saving data to database.
+     *
+     * @return Usenname
