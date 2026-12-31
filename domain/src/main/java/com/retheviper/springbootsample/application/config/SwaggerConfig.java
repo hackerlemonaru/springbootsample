@@ -46,3 +46,7 @@ public class SwaggerConfig {
                 .description("A simple sample of Spring Boot REST API.")
                 .license("retheviper")
                 .licenseUrl("https://github.com/retheviper")
+                .version("0.0.1")
+                .build();
+    }
+}
