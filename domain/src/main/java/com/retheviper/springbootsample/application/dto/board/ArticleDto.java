@@ -18,3 +18,8 @@ public class ArticleDto {
     private long id;
 
     /**
+     * Article's title
+     */
+    private String title;
+
+    /**
