@@ -28,3 +28,17 @@ public class ArticleDto {
     private String content;
 
     /**
+     * Board that this article belongs
+     */
+    private BoardDto board;
+
+    /**
+     * Category that this article belongs
+     */
+    private CategoryDto category;
+
+    /**
+     * Created by
+     */
+    private String createdBy;
+
