@@ -19,3 +19,8 @@ public class CategoryDto {
      * Board that this Category belongs
      */
     private BoardDto board;
+
+    /**
+     * Category's name
+     */
+    private String name;
