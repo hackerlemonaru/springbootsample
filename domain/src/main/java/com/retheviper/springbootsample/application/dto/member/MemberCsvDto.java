@@ -17,3 +17,11 @@ public class MemberCsvDto implements Serializable {
 
     /**
      * Member ID
+     */
+    @CsvBindByName
+    private long id;
+
+    /**
+     * Member's user ID
+     */
+    @CsvBindByName
