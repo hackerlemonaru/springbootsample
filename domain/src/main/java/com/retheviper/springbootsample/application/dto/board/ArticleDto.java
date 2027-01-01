@@ -23,3 +23,8 @@ public class ArticleDto {
     private String title;
 
     /**
+     * Article's content
+     */
+    private String content;
+
+    /**
