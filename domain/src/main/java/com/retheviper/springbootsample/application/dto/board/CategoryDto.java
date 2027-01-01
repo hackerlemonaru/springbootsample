@@ -24,3 +24,4 @@ public class CategoryDto {
      * Category's name
      */
     private String name;
+}
