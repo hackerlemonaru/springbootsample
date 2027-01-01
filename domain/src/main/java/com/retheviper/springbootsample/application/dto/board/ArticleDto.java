@@ -47,3 +47,8 @@ public class ArticleDto {
      */
     private LocalDateTime createdDate;
 
+    /**
+     * Last modified date
+     */
+    private LocalDateTime lastModifiedDate;
+}
