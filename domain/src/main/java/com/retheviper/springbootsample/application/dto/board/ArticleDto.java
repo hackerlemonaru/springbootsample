@@ -42,3 +42,8 @@ public class ArticleDto {
      */
     private String createdBy;
 
+    /**
+     * Created date
+     */
+    private LocalDateTime createdDate;
+
