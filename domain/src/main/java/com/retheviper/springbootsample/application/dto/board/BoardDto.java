@@ -20,3 +20,10 @@ public class BoardDto implements Serializable {
     /**
      * Board's name
      */
+    private String name;
+
+    /**
+     * Board's description
+     */
+    private String description;
+}
