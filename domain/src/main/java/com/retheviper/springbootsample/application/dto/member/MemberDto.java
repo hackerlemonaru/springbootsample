@@ -11,3 +11,13 @@ import java.util.List;
  *
  * @author retheviper
  */
+@Data
+public class MemberDto implements Serializable {
+
+    /**
+     * Member ID
+     */
+    private long id;
+
+    /**
+     * Member's user ID
