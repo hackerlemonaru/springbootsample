@@ -21,3 +21,14 @@ public class MemberDto implements Serializable {
 
     /**
      * Member's user ID
+     */
+    private String userId;
+
+    /**
+     * Member's name
+     */
+    private String name;
+
+    /**
+     * Member's password
+     */
